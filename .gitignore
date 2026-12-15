@@ -1,0 +1,27 @@
+# Python ortamı ve önbellek
+.venv/
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+
+# Derleme çıktıları (EXE'ler GitHub Releases'e yüklenir)
+build/
+dist/
+*.exe
+*.msi
+
+# Test verileri, indirilen medya, kişisel/iç belgeler
+.test-data/
+Downloads/
+TEST_REPORT.md
+*.log
+*.mp3
+*.mp4
+*.zip
+
+# Gizli bilgiler (asla yüklenmez)
+.env
+.env.*
+*.pem
+*.key

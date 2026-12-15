@@ -1,0 +1,5 @@
+customtkinter>=5.2.2,<6
+yt-dlp[default]>=2026.12.12
+mutagen>=1.47,<2
+Pillow>=11,<13
+packaging>=24,<27
